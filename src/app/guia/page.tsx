@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 export default function GuiaPage() {
   return <div className="flex min-h-screen flex-col bg-white text-zinc-900">
     <GuideSchema /><SiteHeader /><MobileNote />
-    <main className="mx-auto w-full max-w-5xl flex-1 px-5 pb-24 pt-10 sm:px-8 sm:pt-16">
+    <main className="cg-editorial cg-editorial-guide mx-auto w-full max-w-5xl flex-1 px-5 pb-24 pt-10 sm:px-8 sm:pt-16">
       <nav className="text-xs text-zinc-500" aria-label="Trilha de navegação"><Link href="/" className="font-semibold text-orange-600 hover:underline">Início</Link> / Guia completo</nav>
       <div className="mt-8 inline-flex items-center gap-2 rounded-full bg-orange-50 px-4 py-2 text-xs font-extrabold uppercase tracking-widest text-orange-700"><BookOpen className="h-4 w-4" /> Material educativo</div>
       <h1 className="mt-5 max-w-3xl text-4xl font-black tracking-tight sm:text-6xl">Um guia para produzir com mais <span className="text-orange-600">segurança e clareza.</span></h1>

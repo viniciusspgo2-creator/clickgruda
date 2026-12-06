@@ -77,7 +77,7 @@ export default function SobrePage() {
       <SiteHeader />
       <MobileNote />
 
-      <main className="mx-auto w-full max-w-3xl flex-1 px-4 py-12 sm:px-6 sm:py-16">
+      <main className="cg-editorial cg-editorial-about mx-auto w-full max-w-3xl flex-1 px-4 py-12 sm:px-6 sm:py-16">
         <nav aria-label="Trilha de navegação" className="text-xs font-semibold text-zinc-400">
           <Link href="/" className="transition-colors hover:text-orange-400">
             Início

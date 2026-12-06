@@ -253,7 +253,7 @@ export default async function ArticlePage({ params }: Props) {
       </section>
 
       {/* Corpo do artigo */}
-      <main className="mx-auto w-full max-w-3xl flex-1 px-4 py-12 sm:px-6">
+      <main className="cg-editorial cg-editorial-article mx-auto w-full max-w-3xl flex-1 px-4 py-12 sm:px-6">
         {/* BLUF: key takeaways do artigo */}
         <aside className="rounded-2xl border border-orange-200 bg-orange-50/60 p-5 sm:p-6" aria-label="Resumo do artigo">
           <p className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-orange-600">

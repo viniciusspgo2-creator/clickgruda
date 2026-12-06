@@ -64,12 +64,12 @@ export function AnalyticsScripts({ config }: { config: PublicMarketingConfig }) 
       <Script id="cg-marketing-init" strategy="afterInteractive" onReady={() => setReady(true)}>{bootstrap}</Script>
       {mode === 'ga4' && <Script id="cg-ga4" src={`https://www.googletagmanager.com/gtag/js?id=${config.ga4Id}`} strategy="afterInteractive" />}
     </>}
-    {loaded && config.consentRequired && consent === null && <aside aria-label="Preferências de cookies" className="fixed bottom-4 left-4 right-4 z-[100] max-w-xl rounded-2xl border border-zinc-200 bg-white p-5 text-zinc-900 shadow-2xl sm:right-auto">
+    {loaded && config.consentRequired && consent === null && <aside aria-label="Preferências de cookies" className="cg-cookie-notice fixed bottom-4 left-4 right-4 z-[100] max-w-lg rounded-2xl border p-4 text-zinc-900 sm:right-auto sm:p-5">
       <p className="text-sm font-bold">Cookies de medição e publicidade</p>
       <p className="mt-2 text-xs leading-relaxed text-zinc-600">Com sua autorização, usamos Google e Meta para medir visitas e melhorar nossas campanhas. Você pode recusar e continuar usando a plataforma.</p>
       <div className="mt-4 flex flex-wrap gap-2">
-        <button onClick={() => choose('rejected')} className="rounded-xl border border-zinc-300 px-4 py-2 text-xs font-bold">Recusar opcionais</button>
-        <button onClick={() => choose('accepted')} className="rounded-xl bg-orange-600 px-4 py-2 text-xs font-bold text-white">Aceitar opcionais</button>
+        <button onClick={() => choose('rejected')} className="min-h-10 rounded-xl border border-zinc-300 px-3 py-2 text-xs font-bold transition-colors hover:bg-zinc-100 motion-reduce:transition-none">Recusar opcionais</button>
+        <button onClick={() => choose('accepted')} className="min-h-10 rounded-xl bg-orange-700 px-3 py-2 text-xs font-bold text-white transition-colors hover:bg-orange-800 motion-reduce:transition-none">Aceitar opcionais</button>
       </div>
     </aside>}
     {loaded && consent !== null && <details className="fixed bottom-2 left-2 z-[99] max-w-xs rounded-xl border border-zinc-200 bg-white p-2 text-xs text-zinc-700 shadow-md">

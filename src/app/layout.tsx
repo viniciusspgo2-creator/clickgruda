@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
+import "./refinements.css";
 import { Toaster } from "@/components/ui/sonner";
 import { GeoSchema } from "@/components/geo/GeoSchema";
 import { AnalyticsScripts } from "@/components/geo/AnalyticsScripts";

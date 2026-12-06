@@ -152,7 +152,7 @@ export default function SublimationChatBot() {
       {open && (
         <section
           aria-label="Assistente Click & Gruda"
-          className="fixed bottom-24 right-4 z-[70] flex h-[min(560px,calc(100dvh-120px))] w-[calc(100vw-2rem)] max-w-[380px] flex-col overflow-hidden rounded-[24px] border border-white/10 bg-[#0b0d13] text-white shadow-[0_28px_70px_rgba(0,0,0,.6)] sm:right-5"
+          className="fixed bottom-24 right-4 z-[70] flex h-[min(560px,calc(100dvh-120px))] w-[calc(100vw-2rem)] max-w-[380px] flex-col overflow-hidden rounded-[20px] border border-[#333b4a] bg-[#10131c] text-white shadow-[0_18px_50px_rgba(0,0,0,.42)] sm:right-5"
         >
           {/* Header */}
           <header className="flex items-center gap-3 border-b border-white/10 bg-[#171a22] px-4 py-3.5">

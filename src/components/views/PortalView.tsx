@@ -976,7 +976,7 @@ export function PortalView() {
                   onClick={() => restricted ? toast.info('Este recurso fica disponível após ativar o acesso.') : setFilter({ tab: t.id, ...(t.id !== 'sazonal' ? { seasonalEventId: null } : {}) })}
                   className={cn(
                     'relative flex shrink-0 items-center gap-1.5 rounded-full px-4 py-2 text-[13px] font-bold transition-colors',
-                    active ? 'text-white' : (t.id === 'bocoes' || t.id === 'sazonal') ? 'text-orange-400 hover:bg-orange-500/10 hover:text-orange-200' : 'text-slate-400 hover:bg-white/10 hover:text-white'
+                    active ? 'cg-mobile-tab-active text-[#23150e]' : (t.id === 'bocoes' || t.id === 'sazonal') ? 'text-orange-400 hover:bg-orange-500/10 hover:text-orange-200' : 'text-slate-400 hover:bg-white/10 hover:text-white'
                   )}
                 >
                   {active && (
@@ -986,14 +986,14 @@ export function PortalView() {
                       transition={{ type: 'spring', stiffness: 420, damping: 34 }}
                     />
                   )}
-                  <t.icon className={cn('h-4 w-4', active && 'text-white', !active && t.id === 'favoritas' && 'text-zinc-400', !active && t.id === 'selecionadas' && 'text-amber-500')} />
+                  <t.icon className={cn('h-4 w-4', active && 'text-[#23150e]', !active && t.id === 'favoritas' && 'text-zinc-400', !active && t.id === 'selecionadas' && 'text-amber-500')} />
                   {t.label}
                   {restricted && <Lock className="h-3 w-3" />}
                   {badge != null && badge > 0 && (
                     <span
                       className={cn(
                         'rounded-full px-1.5 py-0.5 text-[10px] font-black',
-                        active ? 'bg-white/25 text-white' : 'bg-white/10 text-slate-300'
+                        active ? 'bg-black/10 text-[#23150e]' : 'cg-mobile-tab-count bg-white/10 text-slate-300'
                       )}
                     >
                       {badge}

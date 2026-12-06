@@ -183,9 +183,9 @@ export function AdminView() {
               setMobileNav(false)
             }}
             className={cn(
-              'flex w-full items-center gap-3 rounded-xl px-3.5 py-2 text-sm font-bold transition-all',
+              'flex min-h-10 w-full items-center gap-3 rounded-lg border border-transparent px-3.5 py-2 text-left text-sm font-semibold transition-colors motion-reduce:transition-none',
               active
-                ? 'bg-gradient-to-r from-orange-500 to-orange-600 text-white shadow-lg shadow-orange-600/25'
+                ? 'border border-orange-400/25 bg-orange-400/10 text-orange-200 shadow-[inset_3px_0_0_#fb923c]'
                 : 'text-zinc-400 hover:bg-zinc-800/70 hover:text-white'
             )}
           >
@@ -203,9 +203,9 @@ export function AdminView() {
   )
 
   return (
-    <div className="flex min-h-screen overflow-x-hidden bg-zinc-100">
+    <div className="cg-admin flex min-h-screen overflow-x-hidden">
       {/* ============ SIDEBAR DESKTOP ============ */}
-      <aside className="fixed inset-y-0 left-0 z-40 hidden w-64 flex-col bg-zinc-950 p-4 lg:flex">
+      <aside className="cg-admin-sidebar fixed inset-y-0 left-0 z-40 hidden w-64 flex-col border-r border-white/10 p-4 lg:flex">
         <div className="px-2 py-3">
           <Logo dark />
         </div>
@@ -265,7 +265,7 @@ export function AdminView() {
           </div>
         </header>
 
-        <main className="min-w-0 flex-1 p-4 sm:p-6">
+        <main className="mx-auto w-full min-w-0 max-w-[1560px] flex-1 p-4 sm:p-6 xl:p-8">
           <motion.div key={section} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.25 }}>
             {section === 'dashboard' && <DashboardSection onNavigate={setSection} />}
             {section === 'arts' && <AdminArtsSection />}
@@ -293,13 +293,13 @@ export function AdminView() {
 
       {/* Mobile nav */}
       <Sheet open={mobileNav} onOpenChange={setMobileNav}>
-        <SheetContent side="left" className="w-72 bg-zinc-950 p-4">
+        <SheetContent side="left" className="cg-admin-menu w-72 max-w-[90vw] overflow-hidden border-white/10 p-4 text-white">
           <SheetHeader className="p-2 text-left">
             <SheetTitle className="text-white">
               <Logo dark />
             </SheetTitle>
           </SheetHeader>
-          <div className="mt-4">{nav}</div>
+          <div className="mt-1 flex min-h-0 flex-1 flex-col">{nav}</div>
         </SheetContent>
       </Sheet>
     </div>

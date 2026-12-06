@@ -119,7 +119,7 @@ export default async function BlogPage() {
       </section>
 
       {/* Destaque + grade */}
-      <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-12 sm:px-6">
+      <main className="cg-editorial cg-editorial-index mx-auto w-full max-w-6xl flex-1 px-4 py-12 sm:px-6">
         {/* Artigo destaque */}
         <article className="group relative overflow-hidden rounded-3xl border border-zinc-200 shadow-sm transition-all hover:-translate-y-1 hover:border-orange-200 hover:shadow-xl hover:shadow-orange-500/10">
           <Link href={`/blog/${featured.slug}`} className="grid gap-0 md:grid-cols-2">

@@ -75,11 +75,11 @@ export function AuthView() {
   }
 
   return (
-    <div className="flex min-h-screen bg-white">
+    <div className="cg-auth flex min-h-screen">
       {/* ---------- Left brand panel ---------- */}
-      <div className="relative hidden w-[46%] flex-col justify-between overflow-hidden bg-zinc-950 p-10 text-white lg:flex">
+      <div className="relative hidden w-[46%] flex-col justify-between overflow-hidden bg-[#10121b] px-10 py-12 xl:px-14 text-white lg:flex">
         <div className="bg-grid-dark absolute inset-0" aria-hidden />
-        <div className="absolute -left-20 top-1/3 h-80 w-80 rounded-full bg-orange-600/25 blur-[120px]" aria-hidden />
+        <div className="absolute -left-20 top-1/3 h-80 w-80 rounded-full bg-orange-600/15 blur-[120px]" aria-hidden />
 
         <div className="relative">
           <Logo dark />
@@ -120,7 +120,7 @@ export function AuthView() {
       </div>
 
       {/* ---------- Form panel ---------- */}
-      <div className="flex flex-1 flex-col items-center justify-center px-4 py-10">
+      <div className="flex min-w-0 flex-1 flex-col items-center justify-center px-4 py-8 sm:px-8 sm:py-12">
         <div className="w-full max-w-md">
           <div className="mb-8 flex items-center justify-between lg:hidden">
             <Logo />
@@ -128,7 +128,7 @@ export function AuthView() {
 
           <button
             onClick={() => setView('landing')}
-            className="mb-6 inline-flex items-center gap-1.5 text-sm font-semibold text-zinc-400 transition-colors hover:text-orange-600"
+            className="mb-6 inline-flex items-center gap-1.5 text-sm font-semibold text-zinc-600 transition-colors hover:text-orange-600"
           >
             <ArrowLeft className="h-4 w-4" /> Voltar para o site
           </button>
@@ -137,10 +137,10 @@ export function AuthView() {
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.4 }}
-            className="rounded-3xl border border-zinc-200 bg-white p-7 shadow-xl shadow-zinc-200/50 sm:p-8"
+            className="cg-auth-card rounded-[22px] border bg-white p-5 sm:p-8"
           >
             {/* mode switch */}
-            <div className="relative mb-7 grid grid-cols-2 rounded-2xl bg-zinc-100 p-1">
+            <div className="relative mb-6 grid grid-cols-2 gap-1 rounded-xl border border-zinc-200/80 bg-[#f5f3ef] p-1">
               {(['login', 'register'] as const).map((m) => (
                 <button
                   key={m}
@@ -149,13 +149,13 @@ export function AuthView() {
                     setError(null)
                   }}
                   className={`relative z-10 rounded-xl py-2.5 text-sm font-bold transition-colors ${
-                    authMode === m ? 'text-zinc-950' : 'text-zinc-400 hover:text-zinc-600'
+                    authMode === m ? 'text-zinc-950' : 'text-zinc-600 hover:text-zinc-900'
                   }`}
                 >
                   {authMode === m && (
                     <motion.span
                       layoutId="auth-pill"
-                      className="absolute inset-0 -z-10 rounded-xl bg-white shadow-md"
+                      className="absolute inset-0 -z-10 rounded-xl bg-white shadow-sm"
                       transition={{ type: 'spring', stiffness: 400, damping: 32 }}
                     />
                   )}
@@ -258,7 +258,7 @@ export function AuthView() {
               <Button
                 type="submit"
                 disabled={loading || demoBusy}
-                className="h-12 w-full rounded-xl bg-gradient-to-r from-orange-500 to-orange-600 text-[15px] font-black text-white shadow-lg shadow-orange-500/30 hover:brightness-105"
+                className="h-12 w-full rounded-xl bg-orange-700 text-[15px] font-extrabold text-white shadow-sm hover:bg-orange-800"
               >
                 {loading ? (
                   <>

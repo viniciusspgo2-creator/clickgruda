@@ -17,7 +17,7 @@ const NAV = [
 
 export function SiteHeader() {
   return (
-    <header className="sticky top-0 z-40 border-b border-zinc-200/80 bg-white/90 backdrop-blur">
+    <header className="cg-site-header sticky top-0 z-40 border-b backdrop-blur">
       <div className="mx-auto flex h-16 w-full max-w-6xl items-center justify-between gap-3 px-4 sm:px-6">
         <Link href="/" aria-label="Ir para a página inicial da Click & Gruda">
           <Logo />
@@ -35,7 +35,7 @@ export function SiteHeader() {
         </nav>
         <Link
           href="/#preco"
-          className="hidden h-10 items-center rounded-xl bg-gradient-to-r from-orange-500 to-orange-600 px-4 font-extrabold text-white shadow-lg shadow-orange-500/30 transition-all hover:shadow-orange-500/50 hover:brightness-105 md:inline-flex"
+          className="hidden h-10 items-center rounded-xl bg-gradient-to-r from-orange-500 to-orange-600 px-4 font-extrabold text-white shadow-sm transition-colors hover:from-orange-600 hover:to-orange-700 md:inline-flex"
         >
           Ver condições <ArrowRight className="ml-1 h-4 w-4" />
         </Link>
@@ -46,7 +46,7 @@ export function SiteHeader() {
 
 export function MobileNote() {
   return (
-    <p className="mx-auto w-full max-w-6xl px-4 pt-3 text-xs font-medium text-zinc-400 sm:px-6 md:hidden">
+    <p className="cg-site-mobile-nav mx-auto w-full max-w-6xl px-4 py-3 text-xs font-medium text-zinc-600 sm:px-6 md:hidden">
       Navegue:{' '}
       {NAV.map((n, i) => (
         <span key={n.href}>
@@ -62,7 +62,7 @@ export function MobileNote() {
 
 export function SiteFooter() {
   return (
-    <footer className="mt-auto bg-zinc-950 py-10 text-zinc-400">
+    <footer className="cg-site-footer mt-auto border-t py-9 text-zinc-300 sm:py-12">
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6">
         <div className="flex flex-col items-center justify-between gap-6 md:flex-row">
           <Logo dark />
@@ -86,11 +86,11 @@ export function SiteFooter() {
               Preço
             </Link>
           </nav>
-          <p className="text-xs text-zinc-600">
+          <p className="text-xs text-zinc-400">
             © {new Date().getFullYear()} Click &amp; Gruda · Feito para sublimadores
           </p>
         </div>
-        <p className="mt-6 flex items-center justify-center gap-1.5 text-center text-[11px] text-zinc-600">
+        <p className="mt-6 flex items-center justify-center gap-1.5 text-center text-xs text-zinc-400">
           <Coffee className="h-3 w-3" />
           Plataforma de artes digitais para sublimação de canecas · Consulte as condições atuais da oferta
         </p>
